@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Fiscal de Procrastinação</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Sites para Bloquear</h1>
+    
+    <form id="addSiteForm" class="form-container">
+      <input type="text" id="siteInput" placeholder="ex: youtube.com" required>
+      <button type="submit" id="addSiteBtn">Add</button>
+    </form>
+
+    <ul id="blockedList">
+      </ul>
+    
+    <p id="empty-message" style="display: none;">Sua lista de bloqueio está vazia.</p>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
